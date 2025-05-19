@@ -1,1 +1,1 @@
-Welcome to the KSSU wiki!
+[[KSSU]]に関することを中心にいろいろ書きたい
