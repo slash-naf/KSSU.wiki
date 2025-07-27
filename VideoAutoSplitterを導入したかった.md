@@ -11,3 +11,4 @@
 - .vasファイルの例 https://drive.google.com/file/d/1dmdatjgB34eQohq3ju5lI_PtXFpWlS10/view
 
 - なぜか仮想カメラの映像が表示されない。終わり
+- もしかしたらLiveSplitのバージョンの問題かも。分かんないけど
