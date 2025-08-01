@@ -1,0 +1,5 @@
+- コマンドで画像を加工できるやつ
+- https://imagemagick.org/script/download.php
+- 切り抜き
+  - convert <変換前の画像名> -crop (width)x(height)+(x)+(y) <変換後の画像名>
+  - 例: convert before.png -crop 50×50+20+20 after.png
