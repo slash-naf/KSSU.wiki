@@ -42,6 +42,8 @@
   - 開始画面: 全体
 - 全体は480x360だからこれに合わせてより詳細に調整したい
 - 洞窟と銀河はポーズで下画面ホワイトアウトするの考慮しないとか
+```
+convert <変換前の画像名> -crop (width)x(height)+(x)+(y) <変換後の画像名>
 
 magick white.png -crop 240×180+0+0 a.png
 magick black.png -crop 240x180+0+0 a.png
@@ -58,7 +60,7 @@ magick rotk_title.png -crop 224x60+16+254 e.png
 
 magick sb_title.png -crop 214x74+21+248 a.png
 magick gr_title.png -crop 214x74+21+248 b.png
-
+```
 - 暗転は真ん中3分の1で、色許容64、閾値75で良さそう
 - akazeで閾値2で良さげ
 - 小さい画像の判定無理だった。普通に上画面で暗転と直前の場面で判定するか
